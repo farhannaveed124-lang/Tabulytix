@@ -60,4 +60,18 @@ GitHub: [@farhannaveed124-lang](https://github.com/farhannaveed124-lang)
 
 ---
 
-Tabulytix – Making data cleaning simpler and smarter.*
+Tabulytix – Making data cleaning simpler and smarter.
+
+## Application Screenshots
+
+### 1. Dashboard
+![Dashboard](Screenshots/Dashboard.webp)
+
+### 2. Original Dataset Preview
+![Original Dataset Preview](Screenshots/Original%20Dataset%20Preview.webp)
+
+### 3. Cleaning Report
+![Cleaning Report](Screenshots/Cleaning%20Report.webp)
+
+### 4. Automatic Cleaning Report
+![Automatic Cleaning Report](Screenshots/Automatic%20Cleaning%20Report.webp)
