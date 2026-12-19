@@ -1,5 +1,5 @@
 Tabulytix – Smart Data Cleaning Platform
-
+🚀 Live Demo: https://tabulytix.streamlit.app/
 Tabulytix is a Python-based data cleaning platform built with Streamlit. 
 It helps users upload datasets, analyze data quality, clean inconsistencies, and download processed datasets.
 
